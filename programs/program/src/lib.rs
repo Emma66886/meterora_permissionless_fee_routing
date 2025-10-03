@@ -2,7 +2,6 @@ use anchor_lang::prelude::*;
 
 declare_id!("9yyXVXKAAcepMrhGqZJVH3HzcJJtomAk8gjg9YbYHCLo");
 
-// Module declarations
 pub mod constants;
 pub mod errors;
 pub mod helpers;
@@ -10,7 +9,6 @@ pub mod events;
 pub mod states;
 pub mod instructions;
 
-// Re-exports for convenience
 pub use constants::*;
 pub use helpers::*;
 pub use events::*;

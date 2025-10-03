@@ -906,6 +906,7 @@ version = "0.1.0"
 dependencies = [
  "anchor-lang",
  "anchor-spl",
+ "streamflow-sdk",
 ]
 
 [[package]]
@@ -2553,6 +2554,16 @@ dependencies = [
  "spl-discriminator",
  "spl-pod",
  "thiserror 1.0.69",
+]
+
+[[package]]
+name = "streamflow-sdk"
+version = "0.6.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f68f6a626881190fa270478e1e701cff54a40764de36fa4ba88188122a695ca9"
+dependencies = [
+ "anchor-lang",
+ "anchor-spl",
 ]
 
 [[package]]

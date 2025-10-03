@@ -12,4 +12,12 @@ pub enum ErrorCode {
     PayoutBelowThreshold,
     #[msg("Daily cap exceeded")]
     DailyCExceeded,
+    #[msg("Invalid stream account provided")]
+    InvalidStreamAccount,
+    #[msg("Failed to deserialize Streamflow contract data")]
+    StreamflowContractDeserializationError,
+    #[msg("Failed to claim fees from honorary position")]
+    HonoraryPositionFeeClaimError,
+    #[msg("Pool collect fee mode is not quote-only")]
+    InvalidCollectFeeMode,
 }
